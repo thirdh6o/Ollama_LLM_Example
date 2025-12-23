@@ -1,4 +1,4 @@
-# Ollama Chat
+# Ollama_LLM_Example
 
 这是一个基于 FastAPI 和 Vue.js 的全栈聊天应用程序，它使用 Ollama 在本地运行大型语言模型。该项目包括一个用于处理聊天的后端服务器和一个用于用户交互的前端界面。
 
