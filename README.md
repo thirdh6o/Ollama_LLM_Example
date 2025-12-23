@@ -28,17 +28,6 @@
 ## API 使用示例
 
 项目中的 `Untitled-1.py` 文件提供了一个 Python 脚本示例，用于演示如何直接通过 HTTP 请求与 Ollama API 进行交互。该脚本展示了如何发送一个包含模型名称和用户消息的请求，并以流式方式处理返回的响应。这对于测试或在不使用项目提供的前端界面的情况下与语言模型进行交互非常有用。
-## 项目结构
-.
-├── backend/
-│   └── main.py         # FastAPI 后端
-└── frontend/
-├── src/
-│   ├── App.vue     # 主要的 Vue 组件
-│   └── main.js     # 前端入口点
-├── index.html      # HTML 入口文件
-└── package.json    # 前端依赖
-
 
 
 ## 如何运行
